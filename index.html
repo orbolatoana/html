@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+<h1>Dados MySQL</h1>
+
+<h2>Comandos DDL</h2>
+<p> Comandos DDL (Data Definition Language) são instruções SQL usadas para definir, criar, modificar 
+   e remover objetos de um banco de dados, como tabelas, índices e visualizações.</p>
+
+<h3>CREATE DATABASE</h3>
+<p> O comando CREATE DATABASE serve para criar uma nova base de dados (ou banco de dados) num sistema de 
+    gerenciamento de base de dados (SGBD), sendo o primeiro passo para estruturar e armazenar dados em tabelas 
+    e outros objetos dentro desse espaço dedicado, que funciona como um contêiner para a informação organizada.</p>
+
+<h3>USE</h3>
+<p> No MySQL, o comando USE serve para selecionar um banco de dados específico para que todas as operações 
+    subsequentes (como CREATE TABLE, INSERT, SELECT, etc.) sejam executadas nele. Após executar USE nome_do_banco_de_dados;, 
+    você não precisa mais especificar o nome do banco de dados em comandos posteriores, pois o servidor o considera o banco de 
+    dados padrão. </p>
+
+<h3>CREATE TABLE</h3>
+<p> O comando CREATE TABLE no MySQL serve para definir e criar uma nova tabela dentro de um banco de dados, especificando 
+    seu nome, as colunas que a compõem, os tipos de dados para cada coluna e quaisquer restrições ou regras associadas a elas.</p>
+
+<h3>ALTER TABLE</h3>
+<p> A instrução ALTER TABLE no MySQL serve para modificar a estrutura de uma tabela existente, permitindo adicionar, 
+    excluir ou modificar colunas, alterar tipos de dados, renomear colunas, adicionar ou remover índices e alterar restrições.</p>
+
+<h3>DROP COLUMN</h3>
+<p> O comando ALTER TABLE ... DROP COLUMN em MySQL serve para excluir uma ou mais colunas de uma tabela existente, 
+    modificando a sua estrutura para remover os dados e o próprio campo da tabela</p>
+
+<h3>DESCRIBE</h3>
+<p> O comando DESCRIBE no MySQL é utilizado para exibir detalhes sobre a estrutura de uma tabela, como os nomes das 
+    colunas, seus tipos de dados, se aceitam valores nulos (NULL) e se fazem parte de alguma chave.</p>
+
+<h2>Comandos DML</h2>
+<p>Os comandos DML (Data Manipulation Language) são usados para manipular dados em bancos de dados e incluem 
+   principalmente SELECT, INSERT, UPDATE e DELETE, que permitem consultar, adicionar, modificar e remover registros, respetivamente.</p>
+
+<h3>INSERT INTO</h3>
+<p> A instrução INSERT INTO no MySQL serve para adicionar novas linhas (registros) de dados a uma tabela.</p>
+
+<h3>UPTADE</h3>
+    <p>A função do comando UPDATE no MySQL é modificar registros existentes em uma tabela, alterando um ou mais valores de coluna 
+        para as linhas que atendem a condições específicas.</p>
+
+<h3>DELETE FROM</h3>
+    <p>O comando DELETE FROM no MySQL serve para remover linhas (registros) de uma tabela, e não a estrutura da tabela em si.</p>
+
+<h2>Claúsulas de Filtro</h2>
+<p>Cláusulas de filtro são condições usadas para selecionar e exibir dados específicos. Elas definem critérios como uma dimensão
+    (ex: "País"), uma condição (ex: "Igual a") e um valor (ex: "França")</p>
+
+<h3>WHERE</h3>
+    <p> A frase 'where" (onde) em relação a um servidor MySQL se refere à função de filtrar dados de um banco de dados, 
+        utilizando a cláusula WHERE em uma consulta SQL para especificar as condições que os registos devem cumprir.</p>
+    
+<h3>AND</h3>
+    <p>No MySQL, a palavra-chave "AND" é um operador lógico usado na cláusula WHERE para filtrar registos que satisfazem 
+    todas as condições especificadas simultaneamente. </p>
+    
+<h3>LIKE</h3>
+    <p> A cláusula LIKE no servidor MySQL serve para realizar buscas por padrões em campos de texto, em vez de correspondências exatas</p>
+
+<h2>Consultas e Relacionamentos</h2>
+<p>No MySQL, as consultas (comandos SELECT) recuperam dados de uma ou mais tabelas, enquanto os relacionamentos definem como 
+    as tabelas estão conectadas, usando chaves estrangeiras para manter a integridade dos dados.</p>
+
+<h3>SELECT</h3>
+    <p> No MySQL, o comando SELECT serve para consultar e recuperar dados de um ou mais tabelas do banco de dados, sendo a 
+    instrução mais utilizada para ler informações.</p>
+        
+<h3>JOIN</h3>
+    <p>No MySQL, o JOIN serve para combinar linhas de duas ou mais tabelas com base em uma coluna comum ou um relacionamento
+    entre elas, permitindo que os dados de várias fontes sejam acessados numa única consulta e devolvendo um novo conjunto de 
+    resultados com colunas de todas as tabelas unidas.</p>
+        
+<body>
+    
+</body>
+</html>
